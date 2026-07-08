@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizza Los Jarros — Pizzería en Tonalá, Jalisco · Una pizza de buen sabor, mmm…</title>
+  <meta name="description" content="Pizza Los Jarros, la pizzería de Paseos del Valle en Tonalá, Jalisco. Pizzas al horno en 5 tamaños, calzones gigantes, lasaña, hamburguesas, alitas y costillitas BBQ. A domicilio por Uber Eats, Rappi o WhatsApp. Av. Malecón 61 · 33 3680 7266." />
+  <meta name="theme-color" content="#140C07" />
+
+  <meta property="og:title" content="Pizza Los Jarros — Tonalá, Jalisco" />
+  <meta property="og:description" content="Una pizza de buen sabor, mmm… Pizzas al horno, calzones gigantes, alitas y más. A domicilio por Uber Eats, Rappi o WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/hero-horno.webp" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%95%3C/text%3E%3C/svg%3E" />
+
+  <!-- Marca de JS activo: los estados "ocultos" de animación solo existen si hay JS -->
+  <script>document.documentElement.classList.add("js");</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@300..800&family=Space+Mono:wght@400;700&display=swap" />
+
+  <link rel="preload" as="image" href="assets/img/hero-horno.webp" fetchpriority="high" />
+  <link rel="stylesheet" href="styles.css?v=20260707" />
+</head>
+<body>
+
+  <a class="skip-link" href="#local">Saltar al contenido</a>
+
+  <!-- Fondo global -->
+  <div class="aurora" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Cursor personalizado -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor-ring"></div>
+    <div class="cursor-dot"></div>
+    <div class="cursor-label"></div>
+  </div>
+
+  <!-- ============================ SPLASH ============================ -->
+  <div class="splash" data-splash aria-hidden="true">
+    <div class="splash-inner">
+      <div class="splash-word">
+        <span style="animation-delay:.05s">L</span><span style="animation-delay:.12s">o</span><span style="animation-delay:.19s">s</span><span class="sp"></span><span style="animation-delay:.30s">J</span><span style="animation-delay:.37s">a</span><span style="animation-delay:.44s">r</span><span style="animation-delay:.51s">r</span><span style="animation-delay:.58s">o</span><span style="animation-delay:.65s">s</span>
+      </div>
+      <p class="splash-tag">Pizzería · Tonalá · Jal.</p>
+      <div class="splash-bar"></div>
+    </div>
+  </div>
+
+  <!-- ============================ NAV ============================ -->
+  <header class="nav" data-nav>
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#top" data-cursor="arriba">Los Jarros<span class="nav-brand-dot">.</span></a>
+      <nav aria-label="Principal">
+        <ul class="nav-links">
+          <li><a href="#local" data-cursor="ver"><sup>01</sup>El local</a></li>
+          <li><a href="#menu" data-cursor="probar"><sup>02</sup>Menú</a></li>
+          <li><a href="#tamanos" data-cursor="ver"><sup>03</sup>Tamaños</a></li>
+          <li><a href="#galeria" data-cursor="mirar"><sup>04</sup>Galería</a></li>
+          <li><a href="#domicilio" data-cursor="a domicilio"><sup>05</sup>A domicilio</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="#pedido" data-cursor="pedir">Pedir <span class="arr">→</span></a>
+      <button class="burger" data-burger aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Panel móvil -->
+  <div class="mobile-panel" data-mobile-panel>
+    <a href="#local"><sup>01</sup>El local</a>
+    <a href="#menu"><sup>02</sup>Menú</a>
+    <a href="#tamanos"><sup>03</sup>Tamaños</a>
+    <a href="#galeria"><sup>04</sup>Galería</a>
+    <a href="#domicilio"><sup>05</sup>A domicilio</a>
+    <a href="#pedido"><sup>→</sup>Pedir ahora</a>
+    <p class="mobile-meta">Abierto · Lun → Dom · 1:00 PM → 9:45 PM<br />Av. Malecón 61 · Tonalá · Jal.</p>
+  </div>
+
+  <!-- Marca lateral fija -->
+  <aside class="side-badge" aria-hidden="true">
+    <span class="pulse"></span>
+    <span data-bind="hoursShortBadge">ABIERTO · LUN → DOM · 1:00 PM → 9:45 PM</span>
+  </aside>
+
+  <main id="top">
+
+    <!-- ============================ HERO ============================ -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/img/hero-horno.webp" alt="" fetchpriority="high" loading="eager" />
+        <div class="hero-veil"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-kicker reveal">
+          <span class="kicker">Pizzería · <strong>Horno de barrio</strong></span>
+          <span class="kicker">Paseos del Valle / <strong>Tonalá · Jalisco</strong></span>
+        </div>
+
+        <h1 class="hero-title reveal" data-split>
+          <span class="line">Los&nbsp;Ja</span>
+          <span class="line line-2"><em>rros</em><span class="punto">.</span></span>
+        </h1>
+
+        <p class="hero-tag reveal" data-delay="1">Una pizza de buen sabor, <span class="mmm">mmm…</span></p>
+
+        <div class="hero-actions reveal" data-delay="2">
+          <a class="btn btn-primary" href="#pedido" data-cursor="pedir">Pedir ahora <span class="arr">→</span></a>
+          <a class="btn btn-ghost" href="#menu" data-cursor="probar">Ver el menú</a>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true"><span>Baja con hambre</span></div>
+    </section>
+
+    <!-- ============================ MARQUEE ============================ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-inner">
+        <div class="marquee-chunk">
+          <span>Pizzas al horno</span><span class="sep">·</span>
+          <span>Calzones italianos gigantes</span><span class="sep">·</span>
+          <span>Lasaña</span><span class="sep">·</span>
+          <span>Alitas y boneless</span><span class="sep">·</span>
+          <span class="hi">Av. Malecón 61 · Tonalá</span><span class="sep">·</span>
+          <span>Uber Eats</span><span class="sep">·</span>
+          <span>Rappi</span><span class="sep">·</span>
+          <span class="hi">Una pizza de buen sabor, mmm…</span><span class="sep">·</span>
+        </div>
+        <div class="marquee-chunk">
+          <span>Pizzas al horno</span><span class="sep">·</span>
+          <span>Calzones italianos gigantes</span><span class="sep">·</span>
+          <span>Lasaña</span><span class="sep">·</span>
+          <span>Alitas y boneless</span><span class="sep">·</span>
+          <span class="hi">Av. Malecón 61 · Tonalá</span><span class="sep">·</span>
+          <span>Uber Eats</span><span class="sep">·</span>
+          <span>Rappi</span><span class="sep">·</span>
+          <span class="hi">Una pizza de buen sabor, mmm…</span><span class="sep">·</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================ 01 · EL LOCAL ============================ -->
+    <section class="section" id="local">
+      <span class="sec-num" aria-hidden="true">01</span>
+      <div class="container">
+        <header class="sec-head">
+          <p class="kicker reveal">01 · El local</p>
+          <h2 class="sec-title reveal" data-delay="1">Una pizzería de barrio, <em>de las de verdad</em>.</h2>
+        </header>
+
+        <div class="local-grid">
+          <div class="local-collage reveal">
+            <span class="collage-tape">Tonalá · Jal. · Horno encendido</span>
+            <figure class="collage-a"><img src="assets/img/local-horno.webp" alt="Pizza dorándose dentro del horno" loading="lazy" decoding="async" /></figure>
+            <figure class="collage-b"><img src="assets/img/local-masa.webp" alt="Manos trabajando la masa con harina" loading="lazy" decoding="async" /></figure>
+            <figure class="collage-c"><img src="assets/img/gal-rebanada.webp" alt="Mano tomando una rebanada de pizza en la mesa" loading="lazy" decoding="async" /></figure>
+          </div>
+
+          <div class="local-body">
+            <p class="local-lead reveal">Los Jarros es la pizzería de la colonia: horno caliente desde la una de la tarde, masa hecha en casa y tamaños para cualquier hambre — de la chica a la extra grande.</p>
+            <p class="local-support reveal" data-delay="1">Estamos sobre el Malecón, en Paseos del Valle. Puedes pasar por tu pizza, pedirla a domicilio o encargarla por WhatsApp mientras vienes en camino. Aquí la única regla es que salga caliente.</p>
+
+            <dl class="local-dl reveal" data-delay="2">
+              <div>
+                <dt>Horario</dt>
+                <dd data-bind="hoursDisplay">Lunes a domingo · 1:00 PM → 9:45 PM</dd>
+              </div>
+              <div>
+                <dt>Teléfono</dt>
+                <dd><a href="tel:3336807266" data-bind="phoneDisplay" data-bind-href="tel" data-cursor="llamar">33 3680 7266</a></dd>
+              </div>
+              <div>
+                <dt>A domicilio</dt>
+                <dd>Uber Eats · Rappi · WhatsApp <small>El menú completo, hasta tu puerta.</small></dd>
+              </div>
+              <div>
+                <dt>Tamaños</dt>
+                <dd>Chica → Extra Grande <small>Cinco tamaños, cero discusiones.</small></dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="local-aside reveal" data-delay="2">
+            <p class="aside-est">Los Jarros · Tonalá · Jal.</p>
+            <blockquote>“El plan perfecto no se planea: se hornea.”</blockquote>
+            <p class="aside-meta">
+              <strong data-bind="address">Av. Malecón 61, Paseos del Valle, Tonalá, Jal.</strong><br />
+              Sobre la avenida, fácil de encontrar.<br />
+              Recoge en mostrador o pide a domicilio.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 02 · MENÚ ============================ -->
+    <section class="section menu-section menu-pin" id="menu" data-menu>
+      <span class="sec-num" aria-hidden="true">02</span>
+      <div class="container">
+        <header class="sec-head menu-head">
+          <div>
+            <p class="kicker reveal">02 · El menú</p>
+            <h2 class="sec-title reveal" data-delay="1">Del horno <em>a la mesa</em>, sin escalas.</h2>
+          </div>
+          <div class="menu-progress" aria-hidden="true">
+            <span class="cur" data-progress-cur>01</span> / <span data-progress-total>10</span>
+            <div class="menu-progress-bar"><i data-progress-bar></i></div>
+          </div>
+        </header>
+      </div>
+
+      <div class="menu-viewport" data-menu-viewport>
+        <div class="menu-track" data-menu-track>
+
+          <!-- 01 · PEPPERONI -->
+          <article class="menu-card" style="--acc:#E23D28; --liq:#B03A26;" data-cursor="probar">
+            <div class="menu-card-top"><span class="menu-card-idx">Nº 01</span><span class="menu-serie">Del horno</span></div>
+            <div class="dish-wrap">
+              <svg class="dish" viewBox="0 0 300 300" aria-hidden="true">
+                <polygon class="fill" points="250,150 237,200 200,237 150,250 100,237 63,200 50,150 63,100 100,63 150,50 200,63 237,100" />
+                <polygon class="st" pathLength="1" points="270,150 254,210 210,254 150,270 90,254 46,210 30,150 46,90 90,46 150,30 210,46 254,90" />
+                <polygon class="st st-acc" pathLength="1" points="250,150 237,200 200,237 150,250 100,237 63,200 50,150 63,100 100,63 150,50 200,63 237,100" />
+                <line class="st" pathLength="1" x1="79" y1="79" x2="221" y2="221" />
+                <line class="st" pathLength="1" x1="221" y1="79" x2="79" y2="221" />
+                <line class="st" pathLength="1" x1="150" y1="50" x2="150" y2="250" />
+                <line class="st" pathLength="1" x1="50" y1="150" x2="250" y2="150" />
+                <polygon class="st st-acc" pathLength="1" points="168,105 159,121 141,121 132,105 141,89 159,89" />
+                <polygon class="st st-acc" pathLength="1" points="123,170 114,186 96,186 87,170 96,154 114,154" />
+                <polygon class="st st-acc" pathLength="1" points="210,183 201,199 183,199 174,183 183,167 201,167" />
+              </svg>
+            </div>
+            <h3 class="menu-card-name">Peppe<em>roni</em></h3>
+            <p class="menu-card-sub">La de siempre</p>
+            <ul class="menu-ingredients"><li>Pepperoni</li><li>Mozzarella</li><li>Salsa de la casa</li></ul>
+            <p class="menu-card-desc">Doble capa de pepperoni que se riza en el horno y queso que estira hasta donde aguante el brazo. La que nunca falla.</p>
+          </article>
+
+          <!-- 02 · HAWAIANA -->
+          <article class="menu-card" style="--acc:#F0A93B; --liq:#E8A33B;" data-cursor="probar">
+            <div class="menu-card-top"><span class="menu-card-idx">Nº 02</span><span class="menu-serie">Del horno</span></div>
+            <div class="dish-wrap">
+              <svg class="dish" viewBox="0 0 300 300" aria-hidden="true">
+                <polygon class="fill fill-soft" points="150,258 72,96 228,96" />
+                <polygon class="st" pathLength="1" points="150,262 68,92 232,92" />
+                <polygon class="st" pathLength="1" points="60,64 240,64 232,92 68,92" />
+                <polyline class="st st-acc" pathLength="1" points="68,92 82,92 86,112 92,92 118,92 122,120 130,92 168,92 172,108 178,92 232,92" />
+                <polygon class="st st-acc" pathLength="1" points="120,140 136,140 128,126" />
+                <polygon class="st st-acc" pathLength="1" points="160,160 176,160 168,146" />
+                <polygon class="st st-acc" pathLength="1" points="138,190 154,190 146,176" />
+              </svg>
+            </div>
+            <h3 class="menu-card-name">Hawa<em>iana</em></h3>
+            <p class="menu-card-sub">Dulce y salada</p>
+            <ul class="menu-ingredients"><li>Jamón</li><li>Piña</li><li>Mozzarella</li></ul>
+            <p class="menu-card-desc">Piña dorada al horno y jamón sobre queso fundido. En esta casa no se discute: se pide y se acaba.</p>
+          </article>
+
+          <!-- 03 · MEXICANA -->
+          <article class="menu-card" style="--acc:#6CAF5E; --liq:#A34423;" data-cursor="probar">
+            <div class="menu-card-top"><span class="menu-card-idx">Nº 03</span><span class="menu-serie">Del horno</span></div>
+            <div class="dish-wrap">
+              <svg class="dish" viewBox="0 0 300 300" aria-hidden="true">
+                <polygon class="fill" points="150,55 206,74 240,121 240,179 206,226 150,245 94,226 60,179 60,121 94,74" />
+                <polygon class="st" pathLength="1" points="150,35 218,57 259,115 259,186 218,243 150,265 82,243 41,186 41,115 82,57" />
+                <polygon class="st" pathLength="1" points="150,55 206,74 240,121 240,179 206,226 150,245 94,226 60,179 60,121 94,74" />
+                <polyline class="st st-acc" pathLength="1" points="115,110 105,130 112,150 124,158" />
+                <polyline class="st st-acc" pathLength="1" points="185,120 196,140 190,160 178,166" />
+                <polyline class="st st-acc" pathLength="1" points="140,185 150,200 165,205" />
+                <polyline class="st" pathLength="1" points="120,95 140,88 160,90" />
+                <polyline class="st" pathLength="1" points="165,220 185,214 200,200" />
+                <polygon class="st" pathLength="1" points="98,160 112,160 112,174 98,174" />
+                <polygon class="st" pathLength="1" points="196,190 210,190 210,204 196,204" />
+              </svg>
+            </div>
+            <h3 class="menu-card-name">Mexi<em>cana</em></h3>
+            <p class="menu-card-sub">Con picor tapatío</p>
+            <ul class="menu-ingredients"><li>Chorizo</li><li>Jalapeño</li><li>Cebolla</li><li>Frijoles</li></ul>
+            <p class="menu-card-desc">Base de frijol, chorizo doradito, jalapeño y cebolla. Sabe a antojo de viernes por la noche.</p>
+          </article>
+
+          <!-- 04 · ESPECIAL LOS JARROS -->
+          <article class="menu-card" style="--acc:#B4653A; --liq:#B03A26;" data-cursor="probar">
+            <div class="menu-card-top"><span class="menu-card-idx">Nº 04</span><span class="menu-serie">Del horno</span></div>
+            <div class="dish-wrap">
+              <svg class="dish" viewBox="0 0 300 300" aria-hidden="true">
+                <polygon class="fill fill-soft" points="250,150 237,200 200,237 150,250 100,237 63,200 50,150 63,100 100,63 150,50 200,63 237,100" />
+                <polygon class="st" pathLength="1" points="270,150 254,210 210,254 150,270 90,254 46,210 30,150 46,90 90,46 150,30 210,46 254,90" />
+                <polygon class="st" pathLength="1" points="250,150 237,200 200,237 150,250 100,237 63,200 50,150 63,100 100,63 150,50 200,63 237,100" />
+                <polygon class="st st-acc" pathLength="1" points="150,118 172,130 178,156 168,182 132,182 122,156 128,130" />
+                <polyline class="st st-acc" pathLength="1" points="172,136 188,140 188,158 178,162" />
+                <line class="st st-acc" pathLength="1" x1="138" y1="118" x2="162" y2="118" />
+                <polygon class="st" pathLength="1" points="106,98 97,112 81,112 74,98 81,84 97,84" />
+                <polygon class="st" pathLength="1" points="222,120 213,134 197,134 190,120 197,106 213,106" />
+                <polyline class="st" pathLength="1" points="88,196 88,186 80,186 82,174 96,168 110,174 112,186 104,186 104,196" />
+                <line class="st" pathLength="1" x1="188" y1="200" x2="210" y2="188" />
+                <line class="st" pathLength="1" x1="196" y1="212" x2="218" y2="200" />
+              </svg>
+            </div>
+            <h3 class="menu-card-name">Especial <em>Los Jarros</em></h3>
+            <p class="menu-card-sub">La de la casa</p>
+            <ul class="menu-ingredients"><li>Pepperoni</li><li>Jamón</li><li>Champiñón</li><li>Pimiento</li><li>Chorizo</li></ul>
+            <p class="menu-card-desc">Todo lo bueno junto en una sola pizza. La receta con la que empezó esta casa y la que más viaja en moto.</p>
+          </article>
+
+          <!-- 05 · CALZONE ITALIANO -->
+          <article class="menu-card" style="--acc:#F0A93B; --liq:#C98A3F;" data-cursor="probar">
+            <div class="menu-card-top"><span class="menu-card-idx">Nº 05</span><span class="menu-serie">De la cocina</span></div>
+            <div class="dish-wrap">
+              <svg class="dish" viewBox="0 0 300 300" aria-hidden="true">
+                <polygon class="fill fill-soft" points="55,198 61,166 78,137 103,116 134,105 166,105 197,116 222,137 239,166 245,198" />
+                <polyline class="st" pathLength="1" points="40,200 48,160 68,127 98,105 133,93 167,93 202,105 232,127 252,160 260,200" />
+                <polyline class="st" pathLength="1" points="40,200 58,214 76,200 94,214 112,200 130,214 148,200 166,214 184,200 202,214 220,200 238,214 260,200" />
+                <line class="st st-acc" pathLength="1" x1="118" y1="152" x2="138" y2="144" />
+                <line class="st st-acc" pathLength="1" x1="146" y1="138" x2="166" y2="130" />
+                <line class="st st-acc" pathLength="1" x1="174" y1="150" x2="190" y2="142" />
+                <polyline class="st st-acc" pathLength="1" points="120,70 126,54 118,40 124,26" />
+                <polyline class="st st-acc" pathLength="1" points="168,66 174,50 166,36 172,22" />
+              </svg>
+            </div>
+            <h3 class="menu-card-name">Calzone <em>Italiano</em></h3>
+            <p class="menu-card-sub">Gigante, para compartir</p>
+            <ul class="menu-ingredients"><li>Jamón</li><li>Tres quesos</li><li>Champiñón</li></ul>
+            <p class="menu-card-desc">Masa doblada y sellada a mano, inflada en el horno hasta dorarse. Por dentro, queso fundido que no se acaba.</p>
+          </article>
+
+          <!-- 06 · LASAÑA -->
+          <article class="menu-card" style="--acc:#E23D28; --liq:#B4482A;" data-cursor="probar">
+            <div class="menu-card-top"><span class="menu-card-idx">Nº 06</span><span class="menu-serie">De la cocina</span></div>
+            <div class="dish-wrap">
+              <svg class="dish" viewBox="0 0 300 300" aria-hidden="true">
+                <polygon class="fill" points="72,186 228,186 228,204 72,204" />
+                <polygon class="fill fill-soft" points="72,148 228,148 228,166 72,166" />
+                <polygon class="st" pathLength="1" points="70,206 230,206 230,222 70,222" />
+                <polygon class="st" pathLength="1" points="70,168 230,168 230,184 70,184" />
+                <polygon class="st" pathLength="1" points="70,130 230,130 230,146 70,146" />
+                <polyline class="st st-acc" pathLength="1" points="70,130 70,118 84,118 88,138 96,118 118,118 122,142 130,118 160,118 164,134 172,118 204,118 208,140 216,118 230,118 230,130" />
+                <polyline class="st" pathLength="1" points="60,232 240,232 226,246 74,246" />
+                <polyline class="st st-acc" pathLength="1" points="130,96 136,80 128,66 134,52" />
+                <polyline class="st st-acc" pathLength="1" points="170,92 176,76 168,62 174,48" />
+              </svg>
+            </div>
+            <h3 class="menu-card-name">La<em>saña</em></h3>
+            <p class="menu-card-sub">Al horno, en capas</p>
+            <ul class="menu-ingredients"><li>Carne molida</li><li>Bechamel</li><li>Queso gratinado</li></ul>
+            <p class="menu-card-desc">Capas de pasta, carne y bechamel gratinadas hasta el borde. Sale del horno justo cuando el queso truena.</p>
+          </article>
+
+          <!-- 07 · HAMBURGUESA DE RES -->
+          <article class="menu-card" style="--acc:#B4653A; --liq:#8A4B2A;" data-cursor="probar">
+            <div class="menu-card-top"><span class="menu-card-idx">Nº 07</span><span class="menu-serie">De la cocina</span></div>
+            <div class="dish-wrap">
+              <svg class="dish" viewBox="0 0 300 300" aria-hidden="true">
+                <polygon class="fill" points="76,172 224,172 220,192 80,192" />
+                <polygon class="st" pathLength="1" points="75,140 78,112 100,92 150,82 200,92 222,112 225,140" />
+                <line class="st st-acc" pathLength="1" x1="112" y1="110" x2="122" y2="105" />
+                <line class="st st-acc" pathLength="1" x1="146" y1="100" x2="156" y2="98" />
+                <line class="st st-acc" pathLength="1" x1="182" y1="106" x2="192" y2="110" />
+                <polyline class="st st-acc" pathLength="1" points="75,150 95,150 103,164 111,150 141,150 149,166 157,150 189,150 197,162 205,150 225,150" />
+                <polygon class="st" pathLength="1" points="72,170 228,170 224,194 76,194" />
+                <polygon class="st" pathLength="1" points="80,202 220,202 212,226 88,226" />
+              </svg>
+            </div>
+            <h3 class="menu-card-name">Hamburguesa <em>de Res</em></h3>
+            <p class="menu-card-sub">A la plancha</p>
+            <ul class="menu-ingredients"><li>Res 100%</li><li>Queso amarillo</li><li>Vegetales frescos</li></ul>
+            <p class="menu-card-desc">Carne de res a la plancha, pan suave y vegetales frescos. Con papas a la francesa, mejor.</p>
+          </article>
+
+          <!-- 08 · ALITAS -->
+          <article class="menu-card" style="--acc:#E23D28; --liq:#B4502A;" data-cursor="probar">
+            <div class="menu-card-top"><span class="menu-card-idx">Nº 08</span><span class="menu-serie">De la cocina</span></div>
+            <div class="dish-wrap">
+              <svg class="dish" viewBox="0 0 300 300" aria-hidden="true">
+                <polygon class="fill" points="152,110 188,120 208,148 206,182 182,206 148,208 122,188 114,156 128,124" />
+                <polygon class="st" pathLength="1" points="152,108 188,120 208,148 206,182 182,206 148,208 122,188 114,156 128,124" />
+                <line class="st" pathLength="1" x1="150" y1="110" x2="114" y2="74" />
+                <polygon class="st" pathLength="1" points="124,62 119,71 109,71 104,62 109,53 119,53" />
+                <polygon class="st" pathLength="1" points="108,74 103,83 93,83 88,74 93,65 103,65" />
+                <polyline class="st st-acc" pathLength="1" points="236,120 244,104 238,90 246,76" />
+                <polyline class="st st-acc" pathLength="1" points="224,96 230,84 226,72" />
+                <line class="st st-acc" pathLength="1" x1="150" y1="212" x2="150" y2="226" />
+                <line class="st st-acc" pathLength="1" x1="150" y1="232" x2="150" y2="238" />
+              </svg>
+            </div>
+            <h3 class="menu-card-name">Ali<em>tas</em></h3>
+            <p class="menu-card-sub">Búfalo o BBQ</p>
+            <ul class="menu-ingredients"><li>Alitas bañadas</li><li>Apio</li><li>Aderezo ranch</li></ul>
+            <p class="menu-card-desc">Bañadas al momento en búfalo picosita o BBQ dulce. Para los que piden pizza y también quieren alitas.</p>
+          </article>
+
+          <!-- 09 · BONELESS -->
+          <article class="menu-card" style="--acc:#F0A93B; --liq:#C97C2E;" data-cursor="probar">
+            <div class="menu-card-top"><span class="menu-card-idx">Nº 09</span><span class="menu-serie">De la cocina</span></div>
+            <div class="dish-wrap">
+              <svg class="dish" viewBox="0 0 300 300" aria-hidden="true">
+                <polygon class="fill" points="134,138 128,152 112,154 104,142 112,128 128,128" />
+                <polygon class="fill" points="176,126 172,140 156,144 146,134 152,120 168,118" />
+                <polygon class="fill" points="210,148 206,162 190,164 182,152 190,140 206,140" />
+                <polygon class="st" pathLength="1" points="134,138 128,152 112,154 104,142 112,128 128,128" />
+                <polygon class="st" pathLength="1" points="176,126 172,140 156,144 146,134 152,120 168,118" />
+                <polygon class="st" pathLength="1" points="210,148 206,162 190,164 182,152 190,140 206,140" />
+                <line class="st" pathLength="1" x1="70" y1="170" x2="230" y2="170" />
+                <polygon class="st" pathLength="1" points="70,170 90,224 210,224 230,170" />
+                <polyline class="st" pathLength="1" points="128,224 124,238 176,238 172,224" />
+                <line class="st st-acc" pathLength="1" x1="52" y1="150" x2="40" y2="190" />
+                <line class="st st-acc" pathLength="1" x1="64" y1="156" x2="54" y2="196" />
+              </svg>
+            </div>
+            <h3 class="menu-card-name">Bone<em>less</em></h3>
+            <p class="menu-card-sub">Sin hueso, puro sabor</p>
+            <ul class="menu-ingredients"><li>Pollo empanizado</li><li>Salsa a elegir</li><li>Aderezo</li></ul>
+            <p class="menu-card-desc">Trozos de pollo empanizado bañados en la salsa que elijas. Se piden “para compartir” y nunca se comparten.</p>
+          </article>
+
+          <!-- 10 · COSTILLITAS BBQ -->
+          <article class="menu-card" style="--acc:#B4653A; --liq:#7E3B20;" data-cursor="probar">
+            <div class="menu-card-top"><span class="menu-card-idx">Nº 10</span><span class="menu-serie">De la cocina</span></div>
+            <div class="dish-wrap">
+              <svg class="dish" viewBox="0 0 300 300" aria-hidden="true">
+                <polygon class="fill" points="84,110 108,110 106,210 86,210" />
+                <polygon class="fill" points="122,102 146,102 146,214 124,214" />
+                <polygon class="fill" points="160,102 184,102 186,214 164,214" />
+                <polygon class="fill" points="198,110 222,110 224,210 202,210" />
+                <polygon class="st" pathLength="1" points="84,110 108,110 106,210 86,210" />
+                <polygon class="st" pathLength="1" points="122,102 146,102 146,214 124,214" />
+                <polygon class="st" pathLength="1" points="160,102 184,102 186,214 164,214" />
+                <polygon class="st" pathLength="1" points="198,110 222,110 224,210 202,210" />
+                <polygon class="st" pathLength="1" points="104,98 100,106 92,106 88,98 92,90 100,90" />
+                <polygon class="st" pathLength="1" points="142,90 138,98 130,98 126,90 130,82 138,82" />
+                <polygon class="st" pathLength="1" points="180,90 176,98 168,98 164,90 168,82 176,82" />
+                <polygon class="st" pathLength="1" points="218,98 214,106 206,106 202,98 206,90 214,90" />
+                <polyline class="st st-acc" pathLength="1" points="78,150 100,162 124,150 148,164 172,150 196,164 220,150" />
+                <line class="st" pathLength="1" x1="76" y1="224" x2="228" y2="224" />
+              </svg>
+            </div>
+            <h3 class="menu-card-name">Costillitas <em>BBQ</em></h3>
+            <p class="menu-card-sub">Doraditas y pegajosas</p>
+            <ul class="menu-ingredients"><li>Costilla de cerdo</li><li>Salsa BBQ</li><li>Ajonjolí</li></ul>
+            <p class="menu-card-desc">Costillitas barnizadas con BBQ hasta quedar brillantes. Se comen con las manos, sin pena.</p>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Marquee secundario en sentido inverso -->
+      <div class="marquee marquee-rev menu-marquee" aria-hidden="true">
+        <div class="marquee-inner">
+          <div class="marquee-chunk">
+            <span>Mozzarella</span><span class="sep">·</span><span>Pepperoni</span><span class="sep">·</span>
+            <span>Piña</span><span class="sep">·</span><span>Chorizo</span><span class="sep">·</span>
+            <span>Jalapeño</span><span class="sep">·</span><span>Champiñón</span><span class="sep">·</span>
+            <span class="hi">Salsa BBQ</span><span class="sep">·</span><span>Búfalo</span><span class="sep">·</span>
+            <span>Pan de ajo</span><span class="sep">·</span><span>Papas gajo</span><span class="sep">·</span>
+            <span class="hi">Trenzas horneadas</span><span class="sep">·</span><span>Ajonjolí</span><span class="sep">·</span>
+          </div>
+          <div class="marquee-chunk">
+            <span>Mozzarella</span><span class="sep">·</span><span>Pepperoni</span><span class="sep">·</span>
+            <span>Piña</span><span class="sep">·</span><span>Chorizo</span><span class="sep">·</span>
+            <span>Jalapeño</span><span class="sep">·</span><span>Champiñón</span><span class="sep">·</span>
+            <span class="hi">Salsa BBQ</span><span class="sep">·</span><span>Búfalo</span><span class="sep">·</span>
+            <span>Pan de ajo</span><span class="sep">·</span><span>Papas gajo</span><span class="sep">·</span>
+            <span class="hi">Trenzas horneadas</span><span class="sep">·</span><span>Ajonjolí</span><span class="sep">·</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 03 · TAMAÑOS ============================ -->
+    <section class="section" id="tamanos">
+      <span class="sec-num" aria-hidden="true">03</span>
+      <div class="container">
+        <header class="sec-head">
+          <p class="kicker reveal">03 · Tamaños</p>
+          <h2 class="sec-title reveal" data-delay="1">El hambre no es igual todos los días. <em>Tu pizza tampoco.</em></h2>
+        </header>
+
+        <div class="sizes-list reveal">
+          <div class="size-row" style="--acc:#F0A93B;">
+            <div class="size-icon">
+              <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true">
+                <polygon class="sz-crust" points="46,32 42,42 32,46 22,42 18,32 22,22 32,18 42,22" />
+                <polygon class="sz-in" points="40,32 38,38 32,40 26,38 24,32 26,26 32,24 38,26" />
+                <circle class="sz-top" cx="34" cy="30" r="2.2" />
+              </svg>
+            </div>
+            <h3 class="size-name">Chica <span class="size-tag">Tam · 01</span></h3>
+            <p class="size-copy">Para uno con hambre normal.</p>
+          </div>
+
+          <div class="size-row" style="--acc:#6CAF5E;">
+            <div class="size-icon">
+              <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true">
+                <polygon class="sz-crust" points="50,32 45,45 32,50 19,45 14,32 19,19 32,14 45,19" />
+                <polygon class="sz-in" points="43,32 40,40 32,43 24,40 21,32 24,24 32,21 40,24" />
+                <circle class="sz-top" cx="28" cy="28" r="2.2" />
+                <circle class="sz-top" cx="37" cy="36" r="2.2" />
+              </svg>
+            </div>
+            <h3 class="size-name">Mediana <span class="size-tag">Tam · 02</span></h3>
+            <p class="size-copy">Para dos que comparten bien.</p>
+          </div>
+
+          <div class="size-row" style="--acc:#E23D28;">
+            <div class="size-icon">
+              <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true">
+                <polygon class="sz-crust" points="54,32 48,48 32,54 16,48 10,32 16,16 32,10 48,16" />
+                <polygon class="sz-in" points="46,32 42,42 32,46 22,42 18,32 22,22 32,18 42,22" />
+                <circle class="sz-top" cx="27" cy="27" r="2.2" />
+                <circle class="sz-top" cx="38" cy="33" r="2.2" />
+                <circle class="sz-top" cx="29" cy="39" r="2.2" />
+              </svg>
+            </div>
+            <h3 class="size-name">Grande <span class="size-tag">Tam · 03</span></h3>
+            <p class="size-copy">La favorita de la mesa.</p>
+          </div>
+
+          <div class="size-row" style="--acc:#B4653A;">
+            <div class="size-icon">
+              <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true">
+                <polygon class="sz-crust" points="58,32 50,50 32,58 14,50 6,32 14,14 32,6 50,14" />
+                <polygon class="sz-in" points="50,32 45,45 32,50 19,45 14,32 19,19 32,14 45,19" />
+                <circle class="sz-top" cx="26" cy="26" r="2.2" />
+                <circle class="sz-top" cx="40" cy="30" r="2.2" />
+                <circle class="sz-top" cx="30" cy="41" r="2.2" />
+              </svg>
+            </div>
+            <h3 class="size-name">Familiar <span class="size-tag">Tam · 04</span></h3>
+            <p class="size-copy">Para toda la familia, en serio.</p>
+          </div>
+
+          <div class="size-row" style="--acc:#F0A93B;">
+            <div class="size-icon">
+              <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true">
+                <polygon class="sz-crust" points="62,32 53,53 32,62 11,53 2,32 11,11 32,2 53,11" />
+                <polygon class="sz-in" points="54,32 48,48 32,54 16,48 10,32 16,16 32,10 48,16" />
+                <circle class="sz-top" cx="25" cy="25" r="2.2" />
+                <circle class="sz-top" cx="42" cy="28" r="2.2" />
+                <circle class="sz-top" cx="34" cy="42" r="2.2" />
+                <circle class="sz-top" cx="24" cy="38" r="2.2" />
+              </svg>
+            </div>
+            <h3 class="size-name">Extra Grande <span class="size-tag">Tam · 05</span></h3>
+            <p class="size-copy">Cuando el hambre es en grande.</p>
+          </div>
+        </div>
+
+        <div class="sides-strip reveal" data-delay="1">
+          <p class="sides-label">Para acompañar</p>
+          <div class="sides-chips">
+            <span>Papas Gajo</span>
+            <span>Papas a la francesa</span>
+            <span>Pan de ajo · trenzas horneadas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 04 · GALERÍA ============================ -->
+    <section class="section gallery-section" id="galeria">
+      <span class="sec-num" aria-hidden="true">04</span>
+      <div class="container">
+        <header class="sec-head">
+          <p class="kicker reveal">04 · Galería</p>
+          <h2 class="sec-title reveal" data-delay="1">Se ve bien porque <em>sabe mejor</em>.</h2>
+        </header>
+      </div>
+
+      <div class="gallery-lanes" data-cursor="mirar">
+        <div class="lane" style="--lane-t:38s;">
+          <div class="lane-inner">
+            <figure><img src="assets/img/gal-margherita.webp" alt="Pizza margherita con albahaca" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-queso.webp" alt="Rebanada con queso fundido estirándose" loading="lazy" decoding="async" /></figure>
+            <figure class="tall"><img src="assets/img/gal-pepperoni.webp" alt="Pizza de pepperoni recién salida del horno" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-fuego.webp" alt="Brasas del horno de leña" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-calzone.webp" alt="Calzone dorado al horno" loading="lazy" decoding="async" /></figure>
+            <figure class="tall"><img src="assets/img/gal-jitomate.webp" alt="Jitomates rojos maduros" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-margherita.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-queso.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure class="tall"><img src="assets/img/gal-pepperoni.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-fuego.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-calzone.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure class="tall"><img src="assets/img/gal-jitomate.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+          </div>
+        </div>
+
+        <div class="lane" style="--lane-t:60s;">
+          <div class="lane-inner">
+            <figure><img src="assets/img/gal-rebanada.webp" alt="Mano tomando una rebanada de pizza" loading="lazy" decoding="async" /></figure>
+            <figure class="tall"><img src="assets/img/gal-salsa.webp" alt="Salsa de jitomate cociéndose" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-albahaca.webp" alt="Hojas frescas de albahaca" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-harina.webp" alt="Masa y harina en la mesa de trabajo" loading="lazy" decoding="async" /></figure>
+            <figure class="tall"><img src="assets/img/gal-lasana.webp" alt="Lasaña en capas antes de hornear" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/local-masa.webp" alt="Manos amasando la masa" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-rebanada.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure class="tall"><img src="assets/img/gal-salsa.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-albahaca.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-harina.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure class="tall"><img src="assets/img/gal-lasana.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/local-masa.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+          </div>
+        </div>
+
+        <div class="lane lane-rev" style="--lane-t:46s;">
+          <div class="lane-inner">
+            <figure><img src="assets/img/gal-hamburguesa.webp" alt="Hamburguesa de res con queso" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-alitas.webp" alt="Alitas BBQ en el plato" loading="lazy" decoding="async" /></figure>
+            <figure class="tall"><img src="assets/img/gal-papas.webp" alt="Papas fritas doradas" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-panajo.webp" alt="Pan de ajo horneado" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/local-horno.webp" alt="Pizza dentro del horno con llamas" loading="lazy" decoding="async" /></figure>
+            <figure class="tall"><img src="assets/img/gal-queso.webp" alt="Rebanada con queso fundido en la mesa" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-hamburguesa.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-alitas.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure class="tall"><img src="assets/img/gal-papas.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/gal-panajo.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure><img src="assets/img/local-horno.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+            <figure class="tall"><img src="assets/img/gal-queso.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" /></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 05 · A DOMICILIO ============================ -->
+    <section class="section" id="domicilio">
+      <span class="sec-num" aria-hidden="true">05</span>
+      <div class="container">
+        <header class="sec-head">
+          <p class="kicker reveal">05 · A domicilio</p>
+        </header>
+
+        <div class="delivery-card reveal" data-tilt>
+          <div class="delivery-bg" aria-hidden="true">
+            <img src="assets/img/domicilio.webp" alt="" loading="lazy" decoding="async" />
+            <div class="delivery-veil"></div>
+          </div>
+          <div class="delivery-inner">
+            <h2 class="delivery-title">Los Jarros, <em>hasta tu puerta</em>.</h2>
+            <p class="delivery-copy">Pídela por teléfono y pasa por ella, o déjasela a los de la moto: estamos en Uber Eats y Rappi con el menú completo. También tomamos pedidos por WhatsApp — dinos qué se te antoja y te decimos en cuánto sale.</p>
+            <div class="delivery-actions">
+              <a class="btn btn-primary" href="https://wa.me/523336807266?text=Hola%2C%20quiero%20hacer%20un%20pedido%20a%20Pizza%20Los%20Jarros%20%F0%9F%8D%95" target="_blank" rel="noopener" data-bind-href="wa-pedido" data-cursor="WhatsApp">Pedir por WhatsApp <span class="arr">→</span></a>
+              <a class="btn btn-plat" href="https://www.ubereats.com/mx/store/los-jarros-pizza/Fi2Pv9uiS5q3k21yWsmPJg?diningMode=PICKUP&ps=1&surfaceName=" target="_blank" rel="noopener" data-bind-href="uberEats" data-cursor="a domicilio"><span class="plat-dot plat-dot-uber"></span> Uber Eats</a>
+              <a class="btn btn-plat" href="https://www.rappi.com.mx/restaurantes" target="_blank" rel="noopener" data-bind-href="rappi" data-cursor="a domicilio"><span class="plat-dot plat-dot-rappi"></span> Rappi</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ 06 · PEDIDO ============================ -->
+    <section class="section" id="pedido">
+      <span class="sec-num" aria-hidden="true">06</span>
+      <div class="container">
+        <header class="sec-head">
+          <p class="kicker reveal">06 · Tu pedido</p>
+          <h2 class="sec-title reveal" data-delay="1">Dinos qué se te antoja y <em>lo metemos al horno</em>.</h2>
+        </header>
+
+        <div class="order-grid">
+          <form class="order-form reveal" data-order-form novalidate>
+            <div class="field">
+              <div class="field-head"><span class="field-num">01</span><label for="f-nombre">Tu nombre</label></div>
+              <input id="f-nombre" name="nombre" type="text" placeholder="¿Cómo te llamas?" required autocomplete="name" />
+            </div>
+
+            <div class="field">
+              <div class="field-head"><span class="field-num">02</span><label for="f-tel">Tu teléfono</label></div>
+              <input id="f-tel" name="telefono" type="tel" placeholder="Para confirmarte el pedido" required autocomplete="tel" />
+            </div>
+
+            <div class="field-split">
+              <div class="field">
+                <div class="field-head"><span class="field-num">03</span><label for="f-plato">¿Qué se te antoja?</label></div>
+                <select id="f-plato" name="plato" data-order-dish>
+                  <option>Pepperoni</option>
+                  <option>Hawaiana</option>
+                  <option>Mexicana</option>
+                  <option>Especial Los Jarros</option>
+                  <option>Calzone Italiano</option>
+                  <option>Lasaña</option>
+                  <option>Hamburguesa de Res</option>
+                  <option>Alitas</option>
+                  <option>Boneless</option>
+                  <option>Costillitas BBQ</option>
+                </select>
+              </div>
+              <div class="field">
+                <div class="field-head"><span class="field-num">04</span><label for="f-tam">Tamaño</label></div>
+                <select id="f-tam" name="tamano" data-order-size>
+                  <option>Chica</option>
+                  <option>Mediana</option>
+                  <option selected>Grande</option>
+                  <option>Familiar</option>
+                  <option>Extra Grande</option>
+                  <option>No aplica</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="field-head"><span class="field-num">+</span><label for="f-nota">Nota (opcional)</label></div>
+              <textarea id="f-nota" name="nota" placeholder="Sin cebolla, con extra queso, orilla bien dorada…"></textarea>
+            </div>
+
+            <div class="order-submit-row">
+              <button class="btn btn-primary" type="submit" data-cursor="enviar">Enviar pedido por WhatsApp <span class="arr">→</span></button>
+              <a class="order-alt" href="tel:3336807266" data-bind-href="tel" data-cursor="llamar">…o más rápido: llámanos al <span data-bind="phoneDisplay">33 3680 7266</span> →</a>
+            </div>
+          </form>
+
+          <dl class="order-aside reveal" data-delay="1">
+            <div>
+              <dt>Teléfono</dt>
+              <dd><a href="tel:3336807266" data-bind="phoneDisplay" data-bind-href="tel" data-cursor="llamar">33 3680 7266</a></dd>
+            </div>
+            <div>
+              <dt>WhatsApp</dt>
+              <dd><a href="https://wa.me/523336807266" target="_blank" rel="noopener" data-bind-href="wa" data-cursor="WhatsApp">Mándanos mensaje <small>Respondemos en horario de cocina.</small></a></dd>
+            </div>
+            <div>
+              <dt>Dirección</dt>
+              <dd data-bind="address">Av. Malecón 61, Paseos del Valle, Tonalá, Jal.</dd>
+            </div>
+            <div>
+              <dt>Horario</dt>
+              <dd data-bind="hoursDisplay">Lunes a domingo · 1:00 PM → 9:45 PM</dd>
+            </div>
+            <div>
+              <dt>Apps</dt>
+              <dd>
+                <a href="https://www.ubereats.com/mx/search?q=Pizza%20Los%20Jarros" target="_blank" rel="noopener" data-bind-href="uberEats" data-cursor="a domicilio">Uber Eats →</a><br />
+                <a href="https://www.rappi.com.mx/restaurantes" target="_blank" rel="noopener" data-bind-href="rappi" data-cursor="a domicilio">Rappi →</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================ FOOTER ============================ -->
+  <footer class="footer">
+    <div class="footer-mega" aria-hidden="true">
+      <div class="footer-mega-inner">
+        <span class="solid">Los Jarros</span><span class="dotsep">·</span>
+        <span>Los Jarros</span><span class="dotsep">·</span>
+        <span class="solid">Los Jarros</span><span class="dotsep">·</span>
+        <span>Los Jarros</span><span class="dotsep">·</span>
+        <span class="solid">Los Jarros</span><span class="dotsep">·</span>
+        <span>Los Jarros</span><span class="dotsep">·</span>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Cómo llegar</h3>
+          <p data-bind="address">Av. Malecón 61, Paseos del Valle, Tonalá, Jal.</p>
+          <p>Sobre la avenida principal.<br />Estacionamiento en la calle.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Contacto</h3>
+          <a class="big-link" href="tel:3336807266" data-bind="phoneDisplay" data-bind-href="tel" data-cursor="llamar">33 3680 7266</a><br />
+          <a href="https://wa.me/523336807266" target="_blank" rel="noopener" data-bind-href="wa" data-cursor="WhatsApp">WhatsApp →</a><br />
+          <a href="https://www.ubereats.com/mx/search?q=Pizza%20Los%20Jarros" target="_blank" rel="noopener" data-bind-href="uberEats" data-cursor="a domicilio">Uber Eats →</a><br />
+          <a href="https://www.rappi.com.mx/restaurantes" target="_blank" rel="noopener" data-bind-href="rappi" data-cursor="a domicilio">Rappi →</a>
+        </div>
+        <div class="footer-col">
+          <h3>El mapa</h3>
+          <div class="footer-map">
+            <iframe title="Mapa: Pizza Los Jarros, Av. Malecón 61, Tonalá" src="https://www.google.com/maps?q=Pizza%20Los%20Jarros%2C%20Av.%20Malec%C3%B3n%2061%2C%20Paseos%20del%20Valle%2C%20Tonal%C3%A1%2C%20Jalisco&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <span>© 2026 Pizza Los Jarros · Tonalá, Jalisco · Una pizza de buen sabor, mmm…</span>
+        <span>
+          <a href="assets/credits.json" data-cursor="leer">Créditos de imágenes</a>
+          &nbsp;·&nbsp;
+          <a href="#top" data-cursor="arriba">↑ Volver arriba</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts: clásicos con defer, sin módulos ES -->
+  <script defer src="lib/gsap.min.js?v=20260707"></script>
+  <script defer src="lib/ScrollTrigger.min.js?v=20260707"></script>
+  <script defer src="lib/manifest.js?v=20260707"></script>
+  <script defer src="main.js?v=20260707"></script>
+</body>
+</html>
